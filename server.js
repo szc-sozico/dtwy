@@ -18,7 +18,7 @@ app.use(express.json());
 
 // Session (admin 登录用)
 app.use(session({
-  secret: 'daimengde-dynamic-2024',
+  secret: process.env.SESSION_SECRET || 'daimengde-dynamic-2024',
   resave: false,
   saveUninitialized: false,
   cookie: { maxAge: 12 * 60 * 60 * 1000, httpOnly: true }

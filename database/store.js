@@ -6,7 +6,7 @@ const Database = require('better-sqlite3');
 const path = require('path');
 const bcrypt = require('bcryptjs');
 
-const DB_PATH = path.join(__dirname, 'daimengde.db');
+const DB_PATH = process.env.DB_PATH || path.join(__dirname, 'daimengde.db');
 
 let db;
 
