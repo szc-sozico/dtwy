@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="50%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0f3460"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <text x="200" y="140" text-anchor="middle" fill="#c9a96e" font-size="22" font-family="serif" opacity="0.6">戴梦得珠宝</text>
+  <text x="200" y="170" text-anchor="middle" fill="#c9a96e" font-size="14" font-family="serif" opacity="0.4">DAIMENGDE</text>
+</svg>
